@@ -1,0 +1,4 @@
+/build
+/src/main/assets/siglip_text_quant.ort
+/src/main/assets/siglip_vision_quant.ort
+/src/main/assets/tokenizer.json
